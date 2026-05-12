@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>張建明｜有巢氏房屋 能力評估表</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --b-bg:        #EEF7F1;
+    --b-bg-soft:   #FFFFFF;
+    --b-ink:       #153528;
+    --b-ink-soft:  #587165;
+    --b-line:      #CFE3D6;
+    --b-primary:   #007A3D;
+    --b-primary-d: #005F30;
+    --b-accent:    #00A651;
+    --b-accent-d:  #008744;
+    --b-warm:      #C99A45;
+    --b-warm-d:    #A77B2B;
+    --b-pink:      #FF7BA9;
+    --b-pink-d:    #F0568D;
+    --b-sky:       #4FBC78;
+    --b-sky-d:     #278A4F;
+    --b-active:    #153528;
+    --shadow-soft: 0 4px 16px rgba(0,122,61,0.08), 0 1px 3px rgba(21,53,40,0.04);
+    --shadow-card: 0 10px 30px rgba(0,122,61,0.10), 0 2px 6px rgba(21,53,40,0.05);
+    --shadow-btn:  0 6px 16px rgba(0,122,61,0.35);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Noto Sans TC', sans-serif;
+    background: var(--b-bg);
+    color: var(--b-ink);
+    line-height: 1.6;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(circle at 15% 10%, rgba(0,122,61,0.16) 0%, transparent 50%),
+      radial-gradient(circle at 85% 90%, rgba(0,166,81,0.12) 0%, transparent 50%),
+      radial-gradient(circle at 50% 50%, rgba(201,154,69,0.08) 0%, transparent 70%);
+  }
+
+  header {
+    background: linear-gradient(135deg, #005F30 0%, #007A3D 52%, #00A651 100%);
+    color: white;
+    padding: 22px 24px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 4px 20px rgba(0,122,61,0.25);
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: -30px; right: -30px;
+    width: 150px; height: 150px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+  }
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 30%;
+    width: 100px; height: 100px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  header .logo {
+    width: 56px; height: 56px;
+    background: white;
+    color: var(--b-primary);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    padding: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 1;
+  }
+  header .logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  header h1 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    min-width: 0;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+  header .subtitle {
+    margin-left: auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: rgba(255,255,255,0.85);
+    letter-spacing: 3px;
+    position: relative;
+    z-index: 1;
+    font-weight: 500;
+  }
+
+  .container {
+    max-width: 880px;
+    margin: 32px auto;
+    padding: 0 20px;
+  }
+
+  .tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: thin;
+  }
+  .tabs::-webkit-scrollbar { height: 4px; }
+  .tabs::-webkit-scrollbar-thumb { background: var(--b-line); border-radius: 2px; }
+
+  .tab {
+    flex-shrink: 0;
+    padding: 12px 18px;
+    background: white;
+    color: var(--b-ink-soft);
+    border: 1.5px solid var(--b-line);
+    border-radius: 12px;
+    font-family: 'Noto Sans TC', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .tab:hover {
+    background: var(--b-bg);
+    color: var(--b-primary);
+    border-color: var(--b-sky);
+    transform: translateY(-1px);
+  }
+  .tab.active {
+    background: var(--b-primary);
+    color: white;
+    border-color: var(--b-primary);
+    box-shadow: 0 4px 12px rgba(0,122,61,0.35);
+  }
+  .tab-icon { font-size: 15px; }
+
+  .card {
+    background: var(--b-bg-soft);
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: var(--shadow-card);
+    border: 1px solid rgba(207,227,214,0.7);
+  }
+  .panel { display: none; }
+  .panel.active { display: block; animation: fadeIn 0.3s ease; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .panel-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--b-ink);
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .panel-title::before {
+    content: '';
+    width: 5px;
+    height: 24px;
+    background: linear-gradient(180deg, var(--b-primary), var(--b-accent));
+    border-radius: 3px;
+  }
+  .panel-sub {
+    font-size: 13px;
+    color: var(--b-ink-soft);
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--b-line);
+    padding-left: 15px;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+  .row.single { grid-template-columns: 1fr; }
+
+  .field { display: flex; flex-direction: column; gap: 8px; }
+  .field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--b-ink);
+    letter-spacing: 0.3px;
+  }
+  .field label .hint {
+    color: var(--b-ink-soft);
+    font-weight: 400;
+    margin-left: 4px;
+    font-size: 12px;
+  }
+
+  input[type="number"], input[type="text"] {
+    width: 100%;
+    padding: 13px 16px;
+    background: #F8FCF9;
+    border: 1.5px solid var(--b-line);
+    border-radius: 10px;
+    font-family: 'Noto Sans TC', sans-serif;
+    font-size: 15px;
+    color: var(--b-ink);
+    transition: all 0.2s;
+  }
+  input:focus {
+    outline: none;
+    background: white;
+    border-color: var(--b-primary);
+    box-shadow: 0 0 0 3px rgba(0,122,61,0.15);
+  }
+  input::placeholder { color: #9FB4A8; font-weight: 300; }
+
+  .seg {
+    display: grid;
+    background: #F2F8F4;
+    border: 1.5px solid var(--b-line);
+    border-radius: 10px;
+    padding: 4px;
+    gap: 2px;
+  }
+  .seg.cols-2 { grid-template-columns: 1fr 1fr; }
+  .seg.cols-3 { grid-template-columns: repeat(3,1fr); }
+  .seg.cols-4 { grid-template-columns: repeat(4,1fr); }
+
+  .seg button {
+    border: none;
+    background: transparent;
+    padding: 10px 8px;
+    font-family: 'Noto Sans TC', sans-serif;
+    font-size: 13px;
+    color: var(--b-ink-soft);
+    cursor: pointer;
+    border-radius: 7px;
+    transition: all 0.2s;
+    font-weight: 500;
+  }
+  .seg button.active {
+    background: var(--b-primary);
+    color: white;
+    box-shadow: 0 2px 6px rgba(0,122,61,0.3);
+  }
+
+  .submit {
+    width: 100%;
+    padding: 16px;
+    margin-top: 20px;
+    background: linear-gradient(135deg, var(--b-primary), var(--b-primary-d));
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Noto Sans TC', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: var(--shadow-btn);
+  }
+  .submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(0,122,61,0.45);
+  }
+  .submit:active { transform: translateY(0); }
+  .submit.accent { background: linear-gradient(135deg, var(--b-accent), var(--b-accent-d)); box-shadow: 0 6px 16px rgba(0,166,81,0.35); }
+  .submit.accent:hover { box-shadow: 0 8px 22px rgba(0,166,81,0.45); }
+  .submit.warm { background: linear-gradient(135deg, var(--b-warm), var(--b-warm-d)); box-shadow: 0 6px 16px rgba(255,155,30,0.35); }
+  .submit.warm:hover { box-shadow: 0 8px 22px rgba(255,155,30,0.45); }
+  .submit.pink { background: linear-gradient(135deg, var(--b-pink), var(--b-pink-d)); box-shadow: 0 6px 16px rgba(240,86,141,0.35); }
+  .submit.pink:hover { box-shadow: 0 8px 22px rgba(240,86,141,0.45); }
+  .submit.sky { background: linear-gradient(135deg, var(--b-sky), var(--b-sky-d)); box-shadow: 0 6px 16px rgba(39,138,79,0.35); }
+  .submit.sky:hover { box-shadow: 0 8px 22px rgba(39,138,79,0.45); }
+
+  .info {
+    background: linear-gradient(135deg, rgba(0,122,61,0.10), rgba(0,166,81,0.08));
+    border: 1px dashed var(--b-sky);
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: var(--b-ink-soft);
+    margin: 12px 0;
+  }
+  .info strong { color: var(--b-ink); }
+
+  .formula {
+    background: linear-gradient(135deg, #E8F5EC, #F7F1E6);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 22px;
+    text-align: center;
+    border: 1px solid rgba(0,122,61,0.25);
+  }
+  .formula-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: var(--b-primary-d);
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+  }
+  .formula-body {
+    font-size: 14px;
+    color: var(--b-ink);
+    line-height: 1.9;
+  }
+  .formula-body code {
+    background: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: var(--b-primary-d);
+    font-weight: 600;
+    border: 1px solid var(--b-line);
+  }
+
+  .result {
+    margin-top: 24px;
+    padding: 24px;
+    background: linear-gradient(135deg, rgba(0,122,61,0.08), rgba(0,166,81,0.08));
+    border-radius: 14px;
+    border: 1.5px solid rgba(0,122,61,0.2);
+    display: none;
+  }
+  .result.show { display: block; animation: fadeIn 0.4s; }
+
+  .result-headline {
+    font-size: 15px;
+    color: var(--b-ink-soft);
+    margin-bottom: 6px;
+    letter-spacing: 1px;
+    font-weight: 500;
+  }
+  .result-big {
+    font-family: 'Poppins', sans-serif;
+    font-size: 46px;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--b-primary), var(--b-accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 1px;
+    line-height: 1.1;
+    margin-bottom: 4px;
+  }
+  .result-big .unit {
+    font-size: 18px;
+    color: var(--b-ink);
+    margin-left: 6px;
+    font-family: 'Noto Sans TC';
+    font-weight: 600;
+    -webkit-text-fill-color: var(--b-ink);
+  }
+  .result-note {
+    font-size: 13px;
+    color: var(--b-ink-soft);
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px dashed var(--b-line);
+  }
+
+  .result-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 24px;
+  }
+  .result-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    font-size: 14px;
+    border-bottom: 1px dotted var(--b-line);
+  }
+  .result-item .k { color: var(--b-ink-soft); }
+  .result-item .v { color: var(--b-ink); font-weight: 700; }
+
+  .judge {
+    margin-top: 18px;
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .judge.good { background: rgba(0,166,81,0.12); color: var(--b-accent-d); border-left: 4px solid var(--b-accent); }
+  .judge.warn { background: rgba(255,179,71,0.15); color: var(--b-warm-d); border-left: 4px solid var(--b-warm); }
+  .judge.bad  { background: rgba(240,86,141,0.12); color: var(--b-pink-d); border-left: 4px solid var(--b-pink); }
+  .judge strong { display: block; margin-bottom: 4px; font-size: 15px; }
+
+  footer {
+    text-align: center;
+    padding: 36px 20px 28px;
+    color: var(--b-ink-soft);
+    font-size: 12px;
+    line-height: 1.9;
+  }
+  .line-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    padding: 15px 32px;
+    background: linear-gradient(135deg, #06C755, #00A040);
+    color: white;
+    text-decoration: none;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    box-shadow: 0 6px 18px rgba(6,199,85,0.35);
+    transition: all 0.2s;
+  }
+  .line-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(6,199,85,0.45);
+  }
+
+  @media (max-width: 640px) {
+    .card { padding: 24px 18px; }
+    .panel-title { font-size: 22px; }
+    .row { grid-template-columns: 1fr; gap: 14px; }
+    .result-grid { grid-template-columns: 1fr; }
+    .result-big { font-size: 36px; }
+    header { padding: 14px 16px; gap: 10px; }
+    header .logo { width: 46px; height: 46px; }
+    header h1 { font-size: 16px; letter-spacing: 0.5px; }
+    header .subtitle { display: none; }
+    .seg.cols-4 { grid-template-columns: repeat(2,1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="assets/lingxiang-logo.png" alt="嶺翔團隊 Logo"></div>
+  <h1>張建明｜有巢氏房屋 能力評估表</h1>
+  <div class="subtitle">CHANG CHIEN-MING · ESTATE</div>
+</header>
+
+<div class="container">
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-target="p-tax"><span class="tab-icon">🏛</span>房地合一</button>
+    <button class="tab" data-target="p-afford"><span class="tab-icon">💼</span>購屋能力</button>
+    <button class="tab" data-target="p-loan"><span class="tab-icon">🏠</span>房貸試算</button>
+    <button class="tab" data-target="p-fee"><span class="tab-icon">💰</span>買賣雜費</button>
+    <button class="tab" data-target="p-park"><span class="tab-icon">🚗</span>車位拆算</button>
+    <button class="tab" data-target="p-ratio"><span class="tab-icon">📐</span>公設比</button>
+  </nav>
+
+  <div class="card">
+
+    <section class="panel active" id="p-tax">
+      <h2 class="panel-title">房地合一稅試算</h2>
+      <p class="panel-sub">2016 年以後取得的房地，賣出獲利課徵的稅</p>
+
+      <div class="row">
+        <div class="field">
+          <label>賣出總價 <span class="hint">(萬)</span></label>
+          <input type="number" id="t-sell" placeholder="例如: 2000">
+        </div>
+        <div class="field">
+          <label>取得成本 <span class="hint">(萬)</span></label>
+          <input type="number" id="t-cost" placeholder="例如: 1500">
+        </div>
+      </div>
+      <div class="row single">
+        <div class="field">
+          <label>土地漲價總數額 <span class="hint">(萬，參考土增稅單)</span></label>
+          <input type="number" id="t-land" placeholder="例如: 50">
+        </div>
+      </div>
+
+      <div class="field" style="margin-bottom:14px">
+        <label>成本費用扣除</label>
+        <div class="seg cols-2">
+          <button class="active" data-seg="t-feeMode" data-val="default">預設 3%</button>
+          <button data-seg="t-feeMode" data-val="custom">列舉憑證</button>
+        </div>
+        <div class="info" id="t-feeNote">系統計算: NT$0 (成交價 3%，上限 30 萬)</div>
+        <input type="number" id="t-feeCustom" placeholder="輸入列舉費用(萬)" style="display:none">
+      </div>
+
+      <div class="field" style="margin-bottom:14px">
+        <label>持有期間</label>
+        <div class="seg cols-4">
+          <button class="active" data-seg="t-period" data-val="2">2年內</button>
+          <button data-seg="t-period" data-val="5">2-5年</button>
+          <button data-seg="t-period" data-val="10">5-10年</button>
+          <button data-seg="t-period" data-val="99">10年+</button>
+        </div>
+      </div>
+
+      <div class="info">🏡 <strong>自用滿 6 年</strong>可適用「自住優惠」：課稅所得 400 萬以下免稅，超過部分課 10%（需符合本人/配偶/未成年子女設籍 + 持有並居住滿 6 年）</div>
+      <div class="field" style="margin-bottom:14px">
+        <div class="seg cols-2">
+          <button class="active" data-seg="t-self" data-val="0">一般稅率</button>
+          <button data-seg="t-self" data-val="1">自用滿6年</button>
+        </div>
+      </div>
+
+      <button class="submit" onclick="calcTax()">開始試算</button>
+
+      <div class="result" id="t-result">
+        <div class="result-headline">應繳房地合一稅</div>
+        <div class="result-big"><span id="tr-tax">0</span><span class="unit">萬</span></div>
+        <div class="result-note" id="tr-rate"></div>
+        <div class="result-grid">
+          <div class="result-item"><span class="k">課稅所得</span><span class="v" id="tr-income">0</span></div>
+          <div class="result-item"><span class="k">適用稅率</span><span class="v" id="tr-rate2">0</span></div>
+          <div class="result-item"><span class="k">成本費用</span><span class="v" id="tr-fee">0</span></div>
+          <div class="result-item"><span class="k">淨獲利(稅後)</span><span class="v" id="tr-net">0</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-afford">
+      <h2 class="panel-title">購屋能力試算</h2>
+      <p class="panel-sub">從你的月收入和自備款，反推你買得起的總價</p>
+
+      <div class="row">
+        <div class="field">
+          <label>月收入 <span class="hint">(萬)</span></label>
+          <input type="number" id="a-income" placeholder="例如: 6" step="0.1">
+        </div>
+        <div class="field">
+          <label>現有自備款 <span class="hint">(萬)</span></label>
+          <input type="number" id="a-down" placeholder="例如: 200">
+        </div>
+      </div>
+
+      <div class="field" style="margin-bottom:14px">
+        <label>負債比上限 <span class="hint">(月收佔比)</span></label>
+        <div class="seg cols-3">
+          <button class="active" data-seg="a-debt" data-val="0.33">保守 33%</button>
+          <button data-seg="a-debt" data-val="0.5">積極 50%</button>
+          <button data-seg="a-debt" data-val="0.6">緊繃 60%</button>
+        </div>
+      </div>
+
+      <div class="field" style="margin-bottom:14px">
+        <label>貸款年限</label>
+        <div class="seg cols-2">
+          <button data-seg="a-years" data-val="20">20 年</button>
+          <button class="active" data-seg="a-years" data-val="30">30 年</button>
+        </div>
+        <div style="text-align:right;font-size:11px;color:var(--b-ink-soft);margin-top:4px">* 試算利率以 2.3% 估計</div>
+      </div>
+
+      <button class="submit accent" onclick="calcAfford()">計算購屋能力</button>
+
+      <div class="result" id="a-result">
+        <div class="result-headline">你買得起的總價約</div>
+        <div class="result-big"><span id="ar-total">0</span><span class="unit">萬</span></div>
+        <div class="result-note">建議貸款 8 成抓自備款 2 成</div>
+        <div class="result-grid">
+          <div class="result-item"><span class="k">每月可負擔月付</span><span class="v" id="ar-monthly">0</span></div>
+          <div class="result-item"><span class="k">可貸款額度</span><span class="v" id="ar-loan">0</span></div>
+          <div class="result-item"><span class="k">自備款支撐</span><span class="v" id="ar-downMax">0</span></div>
+          <div class="result-item"><span class="k">建議價位區間</span><span class="v" id="ar-range">0</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-loan">
+      <h2 class="panel-title">房貸試算</h2>
+      <p class="panel-sub">本息平均攤還，支援寬限期</p>
+
+      <div class="row">
+        <div class="field">
+          <label>貸款金額 <span class="hint">(萬)</span></label>
+          <input type="number" id="l-amount" placeholder="例如: 1000">
+        </div>
+        <div class="field">
+          <label>年利率 <span class="hint">(%)</span></label>
+          <input type="number" id="l-rate" value="2.2" step="0.01">
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label>貸款期限 <span class="hint">(年)</span></label>
+          <input type="number" id="l-years" value="30">
+        </div>
+        <div class="field">
+          <label>寬限期 <span class="hint">(年)</span></label>
+          <input type="number" id="l-grace" value="0">
+        </div>
+      </div>
+
+      <button class="submit sky" onclick="calcLoan()">房貸試算</button>
+
+      <div class="result" id="l-result">
+        <div class="result-headline">每月應繳金額</div>
+        <div class="result-big"><span id="lr-pay">0</span><span class="unit">元/月</span></div>
+        <div class="result-note" id="lr-graceNote"></div>
+        <div class="result-grid">
+          <div class="result-item"><span class="k">寬限期月付</span><span class="v" id="lr-gracePay">0</span></div>
+          <div class="result-item"><span class="k">寬限期後月付</span><span class="v" id="lr-normalPay">0</span></div>
+          <div class="result-item"><span class="k">總利息支出</span><span class="v" id="lr-interest">0</span></div>
+          <div class="result-item"><span class="k">本息總支出</span><span class="v" id="lr-total">0</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-fee">
+      <h2 class="panel-title">買賣雜費試算</h2>
+      <p class="panel-sub">買方/賣方各自要付的代書費、契稅、印花稅、仲介費等</p>
+
+      <div class="row single">
+        <div class="field">
+          <label>成交總價 <span class="hint">(萬)</span></label>
+          <input type="number" id="f-price" placeholder="例如: 2000">
+        </div>
+      </div>
+
+      <div class="field" style="margin-bottom:14px">
+        <label>您的身分</label>
+        <div class="seg cols-2">
+          <button class="active" data-seg="f-role" data-val="buyer">買方</button>
+          <button data-seg="f-role" data-val="seller">賣方</button>
+        </div>
+      </div>
+
+      <button class="submit pink" onclick="calcFee()">試算雜費</button>
+
+      <div class="result" id="f-result">
+        <div class="result-headline">合計雜費</div>
+        <div class="result-big"><span id="fr-total">0</span><span class="unit">元</span></div>
+        <div class="result-note" id="fr-note"></div>
+        <div id="fr-list"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-park">
+      <h2 class="panel-title">車位拆算</h2>
+      <p class="panel-sub">扣掉車位後的「真實房屋單價」，破解實價登錄被車位灌水的陷阱</p>
+
+      <div class="info">📊 實價登錄或廣告傳單常包含車位價格與坪數，此功能可算出「扣除車位後的真實房屋單價」</div>
+
+      <div class="row">
+        <div class="field">
+          <label>房屋總價 <span class="hint">(含車位，萬)</span></label>
+          <input type="number" id="pk-total" placeholder="例如: 2500">
+        </div>
+        <div class="field">
+          <label>權狀總坪 <span class="hint">(含車位)</span></label>
+          <input type="number" id="pk-area" placeholder="例如: 50" step="0.01">
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label>車位價格 <span class="hint">(萬)</span></label>
+          <input type="number" id="pk-pkPrice" placeholder="例如: 200">
+        </div>
+        <div class="field">
+          <label>車位坪數 <span class="hint">(坪)</span></label>
+          <input type="number" id="pk-pkArea" placeholder="例如: 10" step="0.01">
+        </div>
+      </div>
+
+      <button class="submit warm" onclick="calcPark()">計算單價</button>
+
+      <div class="result" id="pk-result">
+        <div class="result-headline">扣除車位後的真實房屋單價</div>
+        <div class="result-big"><span id="pkr-unit">0</span><span class="unit">萬/坪</span></div>
+        <div class="result-note">比起含車位的「表面單價」，這才是房子的真實行情</div>
+        <div class="result-grid">
+          <div class="result-item"><span class="k">表面單價(含車位)</span><span class="v" id="pkr-surface">0</span></div>
+          <div class="result-item"><span class="k">真實單價(扣車位)</span><span class="v" id="pkr-real">0</span></div>
+          <div class="result-item"><span class="k">純房屋總價</span><span class="v" id="pkr-houseT">0</span></div>
+          <div class="result-item"><span class="k">純房屋坪數</span><span class="v" id="pkr-houseA">0</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-ratio">
+      <h2 class="panel-title">公設比計算</h2>
+      <p class="panel-sub">把「主建物 + 附屬建物 + 公設 + 車位」分開拆，看穿建商的坪數遊戲</p>
+
+      <div class="formula">
+        <div class="formula-title">FORMULA</div>
+        <div class="formula-body">
+          公設比 = <code>(公設坪數 − 車位坪數)</code> ÷ <code>(權狀總坪 − 車位坪數)</code> × 100%<br>
+          <span style="font-size:12px;color:var(--b-ink-soft)">※ 車位若登記在公設內，須先扣除才是真實公設比</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>主建物坪數 <span class="hint">(室內)</span></label>
+          <input type="number" id="r-main" placeholder="例如: 25" step="0.01">
+        </div>
+        <div class="field">
+          <label>附屬建物坪數 <span class="hint">(陽台/雨遮)</span></label>
+          <input type="number" id="r-sub" placeholder="例如: 3" step="0.01">
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label>公設坪數 <span class="hint">(含車位)</span></label>
+          <input type="number" id="r-pub" placeholder="例如: 12" step="0.01">
+        </div>
+        <div class="field">
+          <label>車位坪數 <span class="hint">(沒車位填0)</span></label>
+          <input type="number" id="r-park" placeholder="例如: 8" step="0.01">
+        </div>
+      </div>
+
+      <div class="info">💡 <strong>小提醒</strong>：權狀上的「共有部分」就是公設坪數，車位通常包在裡面。平面車位合理 10-12 坪，若只登記 5-7 坪要小心車道被灌進公設。</div>
+
+      <button class="submit" onclick="calcRatio()">計算公設比</button>
+
+      <div class="result" id="r-result">
+        <div class="result-headline">真實公設比</div>
+        <div class="result-big"><span id="rr-ratio">0</span><span class="unit">%</span></div>
+        <div class="result-note" id="rr-note"></div>
+        <div class="result-grid">
+          <div class="result-item"><span class="k">權狀總坪</span><span class="v" id="rr-total">0</span></div>
+          <div class="result-item"><span class="k">扣除車位後</span><span class="v" id="rr-noPark">0</span></div>
+          <div class="result-item"><span class="k">真實室內坪 (主＋附)</span><span class="v" id="rr-inside">0</span></div>
+          <div class="result-item"><span class="k">真實公設坪</span><span class="v" id="rr-realPub">0</span></div>
+          <div class="result-item"><span class="k">實坪比</span><span class="v" id="rr-realRatio">0</span></div>
+          <div class="result-item"><span class="k">虛坪比</span><span class="v" id="rr-fakeRatio">0</span></div>
+        </div>
+        <div class="judge" id="rr-judge"></div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<footer>
+  © 2026 張建明｜有巢氏房屋 能力評估表 | 僅供參考，實際金額以銀行 / 政府核定為準<br><br>
+  <strong style="color:var(--b-ink)">買房有問題？歡迎免費諮詢張建明</strong><br>
+  <a href="https://line.me/ti/p/alsukEqI9N" target="_blank" rel="noopener" class="line-cta">💬　LINE 加張建明為好友</a>
+</footer>
+
+<script>
+  document.querySelectorAll('#tabs .tab').forEach(t => {
+    t.addEventListener('click', () => {
+      document.querySelectorAll('#tabs .tab').forEach(x => x.classList.remove('active'));
+      document.querySelectorAll('.panel').forEach(x => x.classList.remove('active'));
+      t.classList.add('active');
+      document.getElementById(t.dataset.target).classList.add('active');
+    });
+  });
+
+  document.querySelectorAll('.seg').forEach(seg => {
+    seg.addEventListener('click', e => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      seg.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      if (btn.dataset.seg === 't-feeMode') {
+        const custom = btn.dataset.val === 'custom';
+        document.getElementById('t-feeCustom').style.display = custom ? 'block' : 'none';
+        document.getElementById('t-feeNote').style.display = custom ? 'none' : 'block';
+      }
+    });
+  });
+
+  function getSeg(name) {
+    const btn = document.querySelector(`[data-seg="${name}"].active`);
+    return btn ? btn.dataset.val : null;
+  }
+
+  function fmt(n, d = 0) {
+    if (!isFinite(n)) return '0';
+    return Number(n).toLocaleString('zh-TW', { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+
+  function calcRatio() {
+    const main = +document.getElementById('r-main').value || 0;
+    const sub  = +document.getElementById('r-sub').value || 0;
+    const pub  = +document.getElementById('r-pub').value || 0;
+    const park = +document.getElementById('r-park').value || 0;
+
+    if (main <= 0) { alert('請輸入主建物坪數'); return; }
+    if (park > pub) { alert('車位坪數不能大於公設坪數'); return; }
+
+    const total = main + sub + pub;
+    const totalNoPark = total - park;
+    const realPub = pub - park;
+    const inside = main + sub;
+
+    const ratio = (realPub / totalNoPark) * 100;
+    const realRatio = (inside / totalNoPark) * 100;
+    const fakeRatio = 100 - realRatio;
+
+    document.getElementById('rr-ratio').textContent = ratio.toFixed(2);
+    document.getElementById('rr-total').textContent = fmt(total, 2) + ' 坪';
+    document.getElementById('rr-noPark').textContent = fmt(totalNoPark, 2) + ' 坪';
+    document.getElementById('rr-inside').textContent = fmt(inside, 2) + ' 坪';
+    document.getElementById('rr-realPub').textContent = fmt(realPub, 2) + ' 坪';
+    document.getElementById('rr-realRatio').textContent = realRatio.toFixed(2) + '%';
+    document.getElementById('rr-fakeRatio').textContent = fakeRatio.toFixed(2) + '%';
+
+    const judge = document.getElementById('rr-judge');
+    let txt = '';
+    if (ratio < 25) {
+      judge.className = 'judge good';
+      txt = '<strong>👍 公設偏低</strong>實坪占比高，可能是早期建物或低公設設計，相對划算。但要注意大廳、電梯空間會不會太擁擠。';
+    } else if (ratio <= 32) {
+      judge.className = 'judge good';
+      txt = '<strong>✅ 合理範圍</strong>市場平均落在 28-35%，這個區間屬於正常水準，居住品質與實坪取得平衡。';
+    } else if (ratio <= 38) {
+      judge.className = 'judge warn';
+      txt = '<strong>⚠️ 偏高</strong>新建案常見區間，多半因為公設機能（健身房、交誼廳）較豐富。要評估這些設施你會不會用到。';
+    } else {
+      judge.className = 'judge bad';
+      txt = '<strong>🚨 過高，要小心</strong>超過 38% 算虛坪過多，或可能是車道坪數被灌進公設。建議檢視權狀的「共有部分」明細，特別問車位登記坪數。';
+    }
+    if (park > 0 && park < 8) {
+      txt += '<br><br>📌 你登記的車位只有 ' + park + ' 坪，平面車位合理應該 10-12 坪，<strong>可能車道坪數被灌進公設</strong>，要跟代銷確認。';
+    }
+    judge.innerHTML = txt;
+
+    document.getElementById('rr-note').textContent = `主建物 ${main} + 附屬 ${sub} + 公設 ${pub} + 車位 ${park} 坪`;
+    document.getElementById('r-result').classList.add('show');
+  }
+
+  document.getElementById('t-sell').addEventListener('input', updateFeeNote);
+  function updateFeeNote() {
+    const sell = +document.getElementById('t-sell').value || 0;
+    const def = Math.min(sell * 0.03, 30);
+    document.getElementById('t-feeNote').textContent = `系統計算: NT$${fmt(def * 10000)} (成交價 3%，上限 30 萬)`;
+  }
+
+  function calcTax() {
+    const sell = +document.getElementById('t-sell').value || 0;
+    const cost = +document.getElementById('t-cost').value || 0;
+    const land = +document.getElementById('t-land').value || 0;
+    const period = getSeg('t-period');
+    const feeMode = getSeg('t-feeMode');
+    const self = getSeg('t-self') === '1';
+
+    if (sell <= 0 || cost <= 0) { alert('請輸入賣價與成本'); return; }
+
+    let fee;
+    if (feeMode === 'custom') {
+      fee = +document.getElementById('t-feeCustom').value || 0;
+    } else {
+      fee = Math.min(sell * 0.03, 30);
+    }
+
+    let income = sell - cost - fee - land;
+    if (income < 0) income = 0;
+
+    let rate;
+    if (self) {
+      const taxable = Math.max(income - 400, 0);
+      const tax = taxable * 0.1;
+      document.getElementById('tr-tax').textContent = fmt(tax, 1);
+      document.getElementById('tr-income').textContent = fmt(income, 1) + ' 萬';
+      document.getElementById('tr-rate').textContent = '自用滿6年優惠：400萬免稅 + 超額10%';
+      document.getElementById('tr-rate2').textContent = '10% (自住)';
+      document.getElementById('tr-fee').textContent = fmt(fee, 1) + ' 萬';
+      document.getElementById('tr-net').textContent = fmt(sell - cost - fee - tax, 1) + ' 萬';
+      document.getElementById('t-result').classList.add('show');
+      return;
+    }
+
+    if (period === '2') rate = 0.45;
+    else if (period === '5') rate = 0.35;
+    else if (period === '10') rate = 0.20;
+    else rate = 0.15;
+
+    const tax = income * rate;
+    document.getElementById('tr-tax').textContent = fmt(tax, 1);
+    document.getElementById('tr-income').textContent = fmt(income, 1) + ' 萬';
+    document.getElementById('tr-rate').textContent = `持有 ${period === '2' ? '2 年內' : period === '5' ? '2-5 年' : period === '10' ? '5-10 年' : '10 年以上'}，個人稅率 ${rate * 100}%`;
+    document.getElementById('tr-rate2').textContent = (rate * 100) + '%';
+    document.getElementById('tr-fee').textContent = fmt(fee, 1) + ' 萬';
+    document.getElementById('tr-net').textContent = fmt(sell - cost - fee - tax, 1) + ' 萬';
+    document.getElementById('t-result').classList.add('show');
+  }
+
+  function calcAfford() {
+    const income = +document.getElementById('a-income').value || 0;
+    const down = +document.getElementById('a-down').value || 0;
+    const debt = +getSeg('a-debt');
+    const years = +getSeg('a-years');
+    const rate = 0.023;
+
+    if (income <= 0) { alert('請輸入月收入'); return; }
+
+    const monthlyMax = income * 10000 * debt;
+    const r = rate / 12;
+    const n = years * 12;
+    const loanCap = monthlyMax * (1 - Math.pow(1 + r, -n)) / r;
+    const loanWan = loanCap / 10000;
+
+    const downSupportTotal = down / 0.2;
+    const byLoan = loanWan / 0.8;
+    const total = Math.min(downSupportTotal, byLoan);
+
+    document.getElementById('ar-total').textContent = fmt(total, 0);
+    document.getElementById('ar-monthly').textContent = fmt(monthlyMax) + ' 元';
+    document.getElementById('ar-loan').textContent = fmt(loanWan, 0) + ' 萬';
+    document.getElementById('ar-downMax').textContent = fmt(downSupportTotal, 0) + ' 萬';
+    const low = total * 0.9, high = total * 1.0;
+    document.getElementById('ar-range').textContent = fmt(low, 0) + ' ~ ' + fmt(high, 0) + ' 萬';
+    document.getElementById('a-result').classList.add('show');
+  }
+
+  function calcLoan() {
+    const amount = (+document.getElementById('l-amount').value || 0) * 10000;
+    const annualRate = +document.getElementById('l-rate').value || 0;
+    const years = +document.getElementById('l-years').value || 0;
+    const grace = +document.getElementById('l-grace').value || 0;
+
+    if (amount <= 0 || annualRate <= 0 || years <= 0) { alert('請輸入完整資料'); return; }
+
+    const r = annualRate / 100 / 12;
+    const totalMonths = years * 12;
+    const graceMonths = grace * 12;
+    const repayMonths = totalMonths - graceMonths;
+
+    const gracePay = amount * r;
+    const normalPay = amount * r * Math.pow(1 + r, repayMonths) / (Math.pow(1 + r, repayMonths) - 1);
+
+    const totalPay = gracePay * graceMonths + normalPay * repayMonths;
+    const totalInterest = totalPay - amount;
+
+    if (grace > 0) {
+      document.getElementById('lr-pay').textContent = fmt(gracePay);
+      document.getElementById('lr-graceNote').textContent = `前 ${grace} 年僅還息，之後改本息攤還`;
+    } else {
+      document.getElementById('lr-pay').textContent = fmt(normalPay);
+      document.getElementById('lr-graceNote').textContent = '本息平均攤還';
+    }
+
+    document.getElementById('lr-gracePay').textContent = grace > 0 ? fmt(gracePay) + ' 元' : '—';
+    document.getElementById('lr-normalPay').textContent = fmt(normalPay) + ' 元';
+    document.getElementById('lr-interest').textContent = fmt(totalInterest) + ' 元';
+    document.getElementById('lr-total').textContent = fmt(totalPay) + ' 元';
+    document.getElementById('l-result').classList.add('show');
+  }
+
+  function calcFee() {
+    const price = +document.getElementById('f-price').value || 0;
+    const role = getSeg('f-role');
+    if (price <= 0) { alert('請輸入成交總價'); return; }
+    const priceYuan = price * 10000;
+
+    let items = [];
+    if (role === 'buyer') {
+      items.push({ name: '契稅 (房屋評定現值 6%)', val: priceYuan * 0.012, note: '約成交價 1.2% 估算' });
+      items.push({ name: '印花稅 (公契金額 0.1%)', val: priceYuan * 0.001 });
+      items.push({ name: '代書費 (含登記、過戶)', val: 18000, note: '行情約 1.5-2 萬' });
+      items.push({ name: '仲介費 (買方)', val: priceYuan * 0.02, note: '通常 1-2%' });
+      items.push({ name: '銀行貸款開辦費', val: 6000, note: '依銀行而定' });
+      items.push({ name: '履約保證費', val: priceYuan * 0.0006, note: '雙方各付 0.06%' });
+      items.push({ name: '火險、地震險', val: 3500, note: '一年費用' });
+    } else {
+      items.push({ name: '土地增值稅', val: priceYuan * 0.02, note: '依漲幅，此為粗估' });
+      items.push({ name: '仲介費 (賣方)', val: priceYuan * 0.04, note: '通常 3-4%' });
+      items.push({ name: '代書費 (履約 / 塗銷)', val: 6000 });
+      items.push({ name: '履約保證費', val: priceYuan * 0.0006, note: '雙方各付 0.06%' });
+      items.push({ name: '銀行違約金 (若提前清償)', val: 0, note: '依貸款合約' });
+    }
+
+    let total = items.reduce((s, x) => s + x.val, 0);
+    document.getElementById('fr-total').textContent = fmt(total);
+    document.getElementById('fr-note').textContent = role === 'buyer' ? '買方各項雜費合計（估算）' : '賣方各項雜費合計（估算）';
+
+    const list = items.map(x =>
+      `<div class="result-item"><span class="k">${x.name}${x.note ? ' <em style="color:#aaa;font-size:11px">'+x.note+'</em>' : ''}</span><span class="v">NT$ ${fmt(x.val)}</span></div>`
+    ).join('');
+    document.getElementById('fr-list').innerHTML = `<div class="result-grid">${list}</div>`;
+    document.getElementById('f-result').classList.add('show');
+  }
+
+  function calcPark() {
+    const total = +document.getElementById('pk-total').value || 0;
+    const area = +document.getElementById('pk-area').value || 0;
+    const pkPrice = +document.getElementById('pk-pkPrice').value || 0;
+    const pkArea = +document.getElementById('pk-pkArea').value || 0;
+
+    if (total <= 0 || area <= 0) { alert('請輸入房屋總價與權狀坪數'); return; }
+    if (pkArea >= area) { alert('車位坪數異常'); return; }
+
+    const surfaceUnit = total / area;
+    const houseTotal = total - pkPrice;
+    const houseArea = area - pkArea;
+    const realUnit = houseTotal / houseArea;
+
+    document.getElementById('pkr-unit').textContent = realUnit.toFixed(2);
+    document.getElementById('pkr-surface').textContent = surfaceUnit.toFixed(2) + ' 萬/坪';
+    document.getElementById('pkr-real').textContent = realUnit.toFixed(2) + ' 萬/坪';
+    document.getElementById('pkr-houseT').textContent = fmt(houseTotal, 0) + ' 萬';
+    document.getElementById('pkr-houseA').textContent = houseArea.toFixed(2) + ' 坪';
+    document.getElementById('pk-result').classList.add('show');
+  }
+</script>
+
+</body>
+</html>
